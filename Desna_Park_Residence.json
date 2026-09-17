@@ -1,5 +1,5 @@
 {
-  "generation_time": "2026-09-02 10:00:00",
+  "generation_time": "2026-09-17 10:00:00",
   "building_name": "ЖК Desna Park Residence",
   "currency": "usd",
   "flats": [
@@ -1028,8 +1028,8 @@
       "levels": [
         {
           "level_number": 1,
-          "img_floor": "https://desna.kiev.ua/wp-content/uploads/2026/09/07_55-1.png",
-          "img_flat": "https://desna.kiev.ua/wp-content/uploads/2026/09/07_55-1.png"
+          "img_floor": "https://desna.kiev.ua/wp-content/uploads/2026/08/07_55-3-1.png",
+          "img_flat": "https://desna.kiev.ua/wp-content/uploads/2026/08/07_55-3-1.png"
         }
       ],
       "price_total": "55500",
