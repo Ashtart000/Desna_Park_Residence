@@ -1,5 +1,5 @@
 {
-  "generation_time": "2026-09-17 10:00:00",
+  "generation_time": "2026-09-24 10:00:00",
   "building_name": "ЖК Desna Park Residence",
   "currency": "usd",
   "flats": [
@@ -1112,6 +1112,42 @@
         }
       ],
       "area_living": "30.15"
+    },
+    {
+      "id": "930",
+      "room_count": "3",
+      "area_total": "119.07",
+      "floor": "4",
+      "levels_count": "2",
+      "levels": [
+        {
+          "level_number": 1,
+          "img_floor": "https://desna.kiev.ua/wp-content/uploads/2026/05/09_30.png",
+          "img_flat": "https://desna.kiev.ua/wp-content/uploads/2026/05/09_30.png"
+        },
+        {
+          "level_number": 2,
+          "img_floor": "https://desna.kiev.ua/wp-content/uploads/2026/05/09_30.png",
+          "img_flat": "https://desna.kiev.ua/wp-content/uploads/2026/05/09_30.png"
+        }
+      ],
+      "price_total": "82000",
+      "price_m2": "689",
+      "house_id": "Корпус №9",
+      "section_id": "Секція 2",
+      "status": "available",
+      "flat_number": "30",
+      "explication": [
+        {
+          "name": "1-й рівень",
+          "area": "65.00"
+        },
+        {
+          "name": "2-й рівень",
+          "area": "54.00"
+        }
+      ],
+      "area_living": "50.82"
     }
   ]
 }
