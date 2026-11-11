@@ -1,5 +1,5 @@
 {
-  "generation_time": "2026-07-28 10:00:00",
+  "generation_time": "2026-11-11 10:00:00",
   "building_name": "ЖК Desna Residence",
   "currency": "usd",
   "flats": [
@@ -67,7 +67,7 @@
       "price_m2": "1350",
       "house_id": "Давос 22",
       "section_id": "Секція 1",
-      "status": "available",
+      "status": "sold",
       "flat_number": "2",
       "explication": [
         {
@@ -333,7 +333,7 @@
       "price_m2": "1400",
       "house_id": "Давос 22",
       "section_id": "Секція 1",
-      "status": "available",
+      "status": "sold",
       "flat_number": "8",
       "explication": [
         {
@@ -864,7 +864,7 @@
       "price_m2": "1350",
       "house_id": "Давос 22",
       "section_id": "Секція 1",
-      "status": "available",
+      "status": "sold",
       "flat_number": "19",
       "explication": [
         {
@@ -1065,7 +1065,7 @@
       "price_m2": "1350",
       "house_id": "Давос 23",
       "section_id": "Секція 1",
-      "status": "available",
+      "status": "sold",
       "flat_number": "3",
       "explication": [
         {
